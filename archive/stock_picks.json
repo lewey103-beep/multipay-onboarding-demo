@@ -1,0 +1,192 @@
+{
+  "ftse_100": {
+    "stocks": [
+      {
+        "ticker": "HSBA.L",
+        "composite_score": 81.54,
+        "valuation_score": 90.83,
+        "momentum_score": 93.46,
+        "sentiment_score": 50,
+        "current_price": 1556.2,
+        "pe_ratio": 17.1
+      },
+      {
+        "ticker": "SHEL.L",
+        "composite_score": 70.53,
+        "valuation_score": 92.83,
+        "momentum_score": 59.7,
+        "sentiment_score": 50,
+        "current_price": 3252.0,
+        "pe_ratio": 13.49
+      },
+      {
+        "ticker": "BP.L",
+        "composite_score": 63.01,
+        "valuation_score": 81.78,
+        "momentum_score": 50.86,
+        "sentiment_score": 50,
+        "current_price": 529.1,
+        "pe_ratio": 35.27
+      },
+      {
+        "ticker": "AZN.L",
+        "composite_score": 60.44,
+        "valuation_score": 85.48,
+        "momentum_score": 39.28,
+        "sentiment_score": 50,
+        "current_price": 12812.0,
+        "pe_ratio": 25.68
+      },
+      {
+        "ticker": "ULVR.L",
+        "composite_score": 64.24,
+        "valuation_score": 87.37,
+        "momentum_score": 47.98,
+        "sentiment_score": 50,
+        "current_price": 4584.5,
+        "pe_ratio": 20.74
+      },
+      {
+        "ticker": "GSK.L",
+        "composite_score": 68.31,
+        "valuation_score": 91.86,
+        "momentum_score": 54.47,
+        "sentiment_score": 50,
+        "current_price": 1939.0,
+        "pe_ratio": 13.65
+      },
+      {
+        "ticker": "RECI.L",
+        "composite_score": 58.71,
+        "valuation_score": 91.43,
+        "momentum_score": 27.55,
+        "sentiment_score": 50,
+        "current_price": 116.5,
+        "pe_ratio": 16.64
+      },
+      {
+        "ticker": "SMT.L",
+        "composite_score": 61.79,
+        "valuation_score": 77.26,
+        "momentum_score": 52.52,
+        "sentiment_score": 50,
+        "current_price": 1334.0,
+        "pe_ratio": 4.85
+      },
+      {
+        "ticker": "LLOY.L",
+        "composite_score": 81.31,
+        "valuation_score": 92.45,
+        "momentum_score": 90.94,
+        "sentiment_score": 50,
+        "current_price": 114.2,
+        "pe_ratio": 14.28
+      },
+      {
+        "ticker": "BARC.L",
+        "composite_score": 84.73,
+        "valuation_score": 93.49,
+        "momentum_score": 99.51,
+        "sentiment_score": 50,
+        "current_price": 530.6,
+        "pe_ratio": 12.34
+      }
+    ],
+    "timestamp": "2026-07-27T09:22:08.648843"
+  },
+  "s_and_p_500": {
+    "stocks": [
+      {
+        "ticker": "AAPL",
+        "composite_score": NaN,
+        "valuation_score": 66.08,
+        "momentum_score": NaN,
+        "sentiment_score": 50,
+        "current_price": NaN,
+        "pe_ratio": 40.32
+      },
+      {
+        "ticker": "MSFT",
+        "composite_score": NaN,
+        "valuation_score": 86.58,
+        "momentum_score": NaN,
+        "sentiment_score": 50,
+        "current_price": NaN,
+        "pe_ratio": 22.73
+      },
+      {
+        "ticker": "GOOGL",
+        "composite_score": NaN,
+        "valuation_score": 90.09,
+        "momentum_score": NaN,
+        "sentiment_score": 50,
+        "current_price": NaN,
+        "pe_ratio": 16.05
+      },
+      {
+        "ticker": "AMZN",
+        "composite_score": NaN,
+        "valuation_score": 64.42,
+        "momentum_score": NaN,
+        "sentiment_score": 50,
+        "current_price": NaN,
+        "pe_ratio": 27.76
+      },
+      {
+        "ticker": "NVDA",
+        "composite_score": NaN,
+        "valuation_score": 76.5,
+        "momentum_score": NaN,
+        "sentiment_score": 50,
+        "current_price": NaN,
+        "pe_ratio": 31.63
+      },
+      {
+        "ticker": "TSLA",
+        "composite_score": NaN,
+        "valuation_score": 25.71,
+        "momentum_score": NaN,
+        "sentiment_score": 50,
+        "current_price": NaN,
+        "pe_ratio": 284.57
+      },
+      {
+        "ticker": "META",
+        "composite_score": NaN,
+        "valuation_score": 87.32,
+        "momentum_score": NaN,
+        "sentiment_score": 50,
+        "current_price": NaN,
+        "pe_ratio": 21.64
+      },
+      {
+        "ticker": "NFLX",
+        "composite_score": NaN,
+        "valuation_score": 66.08,
+        "momentum_score": NaN,
+        "sentiment_score": 50,
+        "current_price": NaN,
+        "pe_ratio": 22.04
+      },
+      {
+        "ticker": "CRM",
+        "composite_score": NaN,
+        "valuation_score": 89.33,
+        "momentum_score": NaN,
+        "sentiment_score": 50,
+        "current_price": NaN,
+        "pe_ratio": 18.99
+      },
+      {
+        "ticker": "ADBE",
+        "composite_score": NaN,
+        "valuation_score": 71.23,
+        "momentum_score": NaN,
+        "sentiment_score": 50,
+        "current_price": NaN,
+        "pe_ratio": 12.87
+      }
+    ],
+    "timestamp": "2026-07-27T09:22:08.648864"
+  }
+}

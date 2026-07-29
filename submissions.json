@@ -1,0 +1,554 @@
+[
+  {
+    "id": 4,
+    "createdAt": "2026-07-29T13:53:34.158Z",
+    "payload": {
+      "questionnaire": {
+        "version": "1.10",
+        "status": "Submitted",
+        "savedAt": "2026-07-29T13:53:34.126Z"
+      },
+      "clientDetails": {
+        "clientName": "TESTING 123",
+        "questionnaireDate": "2026-07-29",
+        "legalCompanyName": "",
+        "tradingName": "",
+        "companyNumber": "",
+        "vatNumber": "",
+        "registeredAddress": "",
+        "paymentUrls": []
+      },
+      "contacts": {
+        "primary": {
+          "name": "",
+          "role": "",
+          "email": "",
+          "phone": ""
+        },
+        "technical": {
+          "name": "",
+          "role": "",
+          "email": "",
+          "phone": ""
+        },
+        "finance": {
+          "name": "",
+          "role": "",
+          "email": "",
+          "phone": ""
+        }
+      },
+      "servicesSelected": [],
+      "paymentConfiguration": {
+        "disabledCardTypes": [],
+        "minimumAmount": null,
+        "maximumAmount": null,
+        "denomination": null
+      },
+      "acquirer": {
+        "acquirerName": "",
+        "hasExistingMid": "",
+        "mids": [],
+        "knownConditions": "",
+        "mcc": ""
+      },
+      "iinAndAccountStructure": {
+        "hasIin": "",
+        "serviceAccountStructures": [],
+        "testPans": [],
+        "livePans": []
+      },
+      "tailoring": {
+        "sanDisplayName": "",
+        "clientFilePrefix": "",
+        "fileDeliveryMethod": "",
+        "fileEmailAddress": "",
+        "sftpIp": "",
+        "sftpAuthentication": "",
+        "sftpCredentials": "",
+        "hostFileId": "",
+        "midFilePreference": null
+      },
+      "notifications": {
+        "customerSupportNumber": "",
+        "smsSenderName": "",
+        "emailSenderName": "",
+        "emailDisplayName": ""
+      },
+      "portalUsers": [
+        {
+          "firstName": "",
+          "lastName": "",
+          "email": "",
+          "role": "Superuser"
+        }
+      ],
+      "channels": {
+        "web": {
+          "homepageRequired": "",
+          "homepageUrl": "",
+          "smsReceipts": "",
+          "payByBank": "",
+          "recurringPayments": "",
+          "footerLinks": []
+        },
+        "mobile": {
+          "providerName": "",
+          "accountNumberTip": "",
+          "smsReceipts": "",
+          "payByBank": "",
+          "recurringPayments": ""
+        },
+        "sms": {
+          "senderName": "",
+          "smsReceipts": ""
+        },
+        "ivr": {
+          "welcomeRequired": "",
+          "sanRequired": "",
+          "goodbyeRequired": "",
+          "transferRequired": "",
+          "welcomeMessage": "",
+          "sanInstruction": "",
+          "goodbyeMessage": "",
+          "contactCentreNumber": "",
+          "smsReceipts": ""
+        }
+      },
+      "payByLink": {
+        "singleRequests": "",
+        "batchRequests": "",
+        "partialPayments": "",
+        "instalments": "",
+        "apiOnly": "",
+        "architecture": "",
+        "customSmsTemplates": "",
+        "callMeBack": "",
+        "callMeBackEmail": ""
+      },
+      "apiIntegration": {
+        "useMultiPayApis": "",
+        "multipayArchitecture": "",
+        "useDirectDebitApis": "",
+        "directDebitArchitecture": ""
+      },
+      "virtualTerminal": {
+        "moto": "",
+        "toneMasking": "",
+        "telephonyProvider": "",
+        "sowSignedOff": "",
+        "sowReference": "",
+        "agentCount": null,
+        "recurringSchedules": "",
+        "pciConfirmation": false
+      },
+      "recurringPayments": {
+        "recurringApiOnly": "",
+        "schedulerApis": "",
+        "schedulerPortal": ""
+      },
+      "dataProtection": {
+        "dormancyDays": 180,
+        "registeredRetentionDays": 180,
+        "guestRetentionDays": 90,
+        "deactivationNoticeDays": 21
+      },
+      "bankDetails": {
+        "accountHolder": "",
+        "bankNameAddress": "",
+        "sortCode": "",
+        "accountNumber": "",
+        "authorisedSignatory": "",
+        "authorisedDate": ""
+      }
+    }
+  },
+  {
+    "id": 3,
+    "createdAt": "2026-07-09T09:53:31.973Z",
+    "payload": {
+      "questionnaire": {
+        "version": "1.10",
+        "status": "Submitted",
+        "savedAt": "2026-07-09T09:53:31.943Z"
+      },
+      "clientDetails": {
+        "clientName": "Lewis AS",
+        "questionnaireDate": "2026-07-09",
+        "legalCompanyName": "PayPoint",
+        "tradingName": "",
+        "companyNumber": "2",
+        "vatNumber": "",
+        "registeredAddress": "al11el",
+        "paymentUrls": [
+          "www.test.com"
+        ]
+      },
+      "contacts": {
+        "primary": {
+          "name": "A Lewis",
+          "role": "Head",
+          "email": "t@t.com",
+          "phone": "123456788"
+        },
+        "technical": {
+          "name": "Lewis A",
+          "role": "Head",
+          "email": "t@t.com",
+          "phone": "123456"
+        },
+        "finance": {
+          "name": "andrew",
+          "role": "Head",
+          "email": "t@t.com",
+          "phone": "12345678"
+        }
+      },
+      "servicesSelected": [
+        "sms"
+      ],
+      "paymentConfiguration": {
+        "disabledCardTypes": [],
+        "minimumAmount": 1000000,
+        "maximumAmount": 200000000000,
+        "denomination": "wholePounds"
+      },
+      "acquirer": {
+        "acquirerName": "Lloyds",
+        "hasExistingMid": "Yes",
+        "mids": [],
+        "knownConditions": "",
+        "mcc": ""
+      },
+      "iinAndAccountStructure": {
+        "hasIin": "No",
+        "serviceAccountStructures": [
+          {
+            "serviceTypeName": "utility",
+            "serviceAccountNumberLength": "12",
+            "iinNumber": "2",
+            "iinStartPosition": "",
+            "iinLength": "",
+            "serviceSpecificStartPosition": "",
+            "serviceSpecificLength": "",
+            "serviceId": "",
+            "customerAccountStartPosition": "",
+            "customerAccountLength": "",
+            "luhnCheckDigitPosition": "",
+            "exampleServiceAccountNumber": "123456789"
+          }
+        ],
+        "testPans": [
+          "134567"
+        ],
+        "livePans": [
+          "234567890"
+        ]
+      },
+      "tailoring": {
+        "sanDisplayName": "Tester",
+        "clientFilePrefix": "123",
+        "fileDeliveryMethod": "email",
+        "fileEmailAddress": "",
+        "sftpIp": "",
+        "sftpAuthentication": "",
+        "sftpCredentials": "",
+        "hostFileId": "",
+        "midFilePreference": null
+      },
+      "notifications": {
+        "customerSupportNumber": "000000",
+        "smsSenderName": "testertest",
+        "emailSenderName": "t@t.com",
+        "emailDisplayName": "collections"
+      },
+      "portalUsers": [
+        {
+          "firstName": "andrew",
+          "lastName": "lewis",
+          "email": "alewis@paypoint.com",
+          "role": "Superuser"
+        }
+      ],
+      "channels": {
+        "web": {
+          "homepageRequired": "",
+          "homepageUrl": "",
+          "smsReceipts": "",
+          "payByBank": "",
+          "recurringPayments": "",
+          "footerLinks": []
+        },
+        "mobile": {
+          "providerName": "",
+          "accountNumberTip": "",
+          "smsReceipts": "",
+          "payByBank": "",
+          "recurringPayments": ""
+        },
+        "sms": {
+          "senderName": "collections",
+          "smsReceipts": "Yes"
+        },
+        "ivr": {
+          "welcomeRequired": "",
+          "sanRequired": "",
+          "goodbyeRequired": "",
+          "transferRequired": "",
+          "welcomeMessage": "",
+          "sanInstruction": "",
+          "goodbyeMessage": "",
+          "contactCentreNumber": "",
+          "smsReceipts": ""
+        }
+      },
+      "payByLink": {
+        "singleRequests": "",
+        "batchRequests": "",
+        "partialPayments": "",
+        "instalments": "",
+        "apiOnly": "",
+        "architecture": "",
+        "customSmsTemplates": "",
+        "callMeBack": "",
+        "callMeBackEmail": ""
+      },
+      "apiIntegration": {
+        "useMultiPayApis": "",
+        "multipayArchitecture": "",
+        "useDirectDebitApis": "",
+        "directDebitArchitecture": ""
+      },
+      "virtualTerminal": {
+        "moto": "",
+        "toneMasking": "",
+        "telephonyProvider": "",
+        "sowSignedOff": "",
+        "sowReference": "",
+        "agentCount": null,
+        "recurringSchedules": "",
+        "pciConfirmation": false
+      },
+      "recurringPayments": {
+        "recurringApiOnly": "",
+        "schedulerApis": "",
+        "schedulerPortal": ""
+      },
+      "dataProtection": {
+        "dormancyDays": 180,
+        "registeredRetentionDays": 180,
+        "guestRetentionDays": 90,
+        "deactivationNoticeDays": 21
+      },
+      "bankDetails": {
+        "accountHolder": "",
+        "bankNameAddress": "",
+        "sortCode": "",
+        "accountNumber": "",
+        "authorisedSignatory": "",
+        "authorisedDate": ""
+      }
+    }
+  },
+  {
+    "id": 2,
+    "createdAt": "2026-07-08T14:26:48.399Z",
+    "payload": {
+      "questionnaire": {
+        "version": "1.10",
+        "status": "Submitted",
+        "savedAt": "2026-07-08T14:26:48.362Z"
+      },
+      "clientDetails": {
+        "clientName": "Andrew Lewis TEST",
+        "questionnaireDate": "2026-07-08",
+        "legalCompanyName": "COMPANY 1",
+        "tradingName": "",
+        "companyNumber": "123456",
+        "vatNumber": "",
+        "registeredAddress": "www.com",
+        "paymentUrls": [
+          "www.com"
+        ]
+      },
+      "contacts": {
+        "primary": {
+          "name": "A Lewis",
+          "role": "Head",
+          "email": "t@t.conm",
+          "phone": "123456789"
+        },
+        "technical": {
+          "name": "T",
+          "role": "T",
+          "email": "T@T.com",
+          "phone": "12345678"
+        },
+        "finance": {
+          "name": "t",
+          "role": "t",
+          "email": "lewey103@gmail.com",
+          "phone": "123456789"
+        }
+      },
+      "servicesSelected": [
+        "payByBank"
+      ],
+      "paymentConfiguration": {
+        "disabledCardTypes": [
+          "Visa Electron",
+          "Maestro"
+        ],
+        "minimumAmount": 111,
+        "maximumAmount": 111111,
+        "denomination": "wholePounds"
+      },
+      "acquirer": {
+        "acquirerName": "lloyds",
+        "hasExistingMid": "Yes",
+        "mids": [],
+        "knownConditions": "",
+        "mcc": ""
+      },
+      "iinAndAccountStructure": {
+        "hasIin": "No",
+        "serviceAccountStructures": [
+          {
+            "serviceTypeName": "billpay",
+            "serviceAccountNumberLength": "12",
+            "iinNumber": "6",
+            "iinStartPosition": "",
+            "iinLength": "",
+            "serviceSpecificStartPosition": "",
+            "serviceSpecificLength": "",
+            "serviceId": "",
+            "customerAccountStartPosition": "",
+            "customerAccountLength": "",
+            "luhnCheckDigitPosition": "",
+            "exampleServiceAccountNumber": "1234567890"
+          }
+        ],
+        "testPans": [
+          "1234567890"
+        ],
+        "livePans": [
+          "098765432"
+        ]
+      },
+      "tailoring": {
+        "sanDisplayName": "test",
+        "clientFilePrefix": "12",
+        "fileDeliveryMethod": "sftpPush",
+        "fileEmailAddress": "",
+        "sftpIp": "",
+        "sftpAuthentication": "",
+        "sftpCredentials": "",
+        "hostFileId": "",
+        "midFilePreference": null
+      },
+      "notifications": {
+        "customerSupportNumber": "12345678",
+        "smsSenderName": "12345678",
+        "emailSenderName": "12345678",
+        "emailDisplayName": "tester"
+      },
+      "portalUsers": [
+        {
+          "firstName": "we",
+          "lastName": "w",
+          "email": "w@w.com",
+          "role": "Superuser"
+        }
+      ],
+      "channels": {
+        "web": {
+          "homepageRequired": "",
+          "homepageUrl": "",
+          "smsReceipts": "",
+          "payByBank": "",
+          "recurringPayments": "",
+          "footerLinks": []
+        },
+        "mobile": {
+          "providerName": "",
+          "accountNumberTip": "",
+          "smsReceipts": "",
+          "payByBank": "",
+          "recurringPayments": ""
+        },
+        "sms": {
+          "senderName": "",
+          "smsReceipts": ""
+        },
+        "ivr": {
+          "welcomeRequired": "",
+          "sanRequired": "",
+          "goodbyeRequired": "",
+          "transferRequired": "",
+          "welcomeMessage": "",
+          "sanInstruction": "",
+          "goodbyeMessage": "",
+          "contactCentreNumber": "",
+          "smsReceipts": ""
+        }
+      },
+      "payByLink": {
+        "singleRequests": "",
+        "batchRequests": "",
+        "partialPayments": "",
+        "instalments": "",
+        "apiOnly": "",
+        "architecture": "",
+        "customSmsTemplates": "",
+        "callMeBack": "",
+        "callMeBackEmail": ""
+      },
+      "apiIntegration": {
+        "useMultiPayApis": "",
+        "multipayArchitecture": "",
+        "useDirectDebitApis": "",
+        "directDebitArchitecture": ""
+      },
+      "virtualTerminal": {
+        "moto": "",
+        "toneMasking": "",
+        "telephonyProvider": "",
+        "sowSignedOff": "",
+        "sowReference": "",
+        "agentCount": null,
+        "recurringSchedules": "",
+        "pciConfirmation": false
+      },
+      "recurringPayments": {
+        "recurringApiOnly": "",
+        "schedulerApis": "",
+        "schedulerPortal": ""
+      },
+      "dataProtection": {
+        "dormancyDays": 180,
+        "registeredRetentionDays": 180,
+        "guestRetentionDays": 90,
+        "deactivationNoticeDays": 21
+      },
+      "bankDetails": {
+        "accountHolder": "",
+        "bankNameAddress": "",
+        "sortCode": "",
+        "accountNumber": "",
+        "authorisedSignatory": "lewis",
+        "authorisedDate": "2026-07-08"
+      }
+    }
+  },
+  {
+    "id": 1,
+    "createdAt": "2026-07-08T12:28:31.211Z",
+    "payload": {
+      "test": true,
+      "clientDetails": {
+        "clientName": "Test Co",
+        "questionnaireDate": "2026-07-08"
+      }
+    }
+  }
+]
